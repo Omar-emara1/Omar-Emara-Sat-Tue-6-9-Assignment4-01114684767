@@ -1,0 +1,143 @@
+@media screen and (min-width:640px){
+    .s-100{
+        width: 100% !important;
+    }
+    .s-50{
+        width: 50% !important;
+    }
+    .s-33{
+        width: 33.33% !important;
+    }
+    .s-25{
+        width: 25% !important;
+    }
+    .s-20{
+        width: 20% !important;
+    }
+    .s-16{
+        width: 16.66% !important;
+    }
+}
+@media screen and (min-width:786px){
+    .m-100{
+        width: 100% !important;
+    }
+    .m-50{
+        width: 50% !important;
+    }
+    .m-33{
+        width: 33.33% !important;
+    }
+    .m-25{
+        width: 25% !important;
+    }
+    .m-20{
+        width: 20% !important;
+    }
+    .m-16{
+        width: 16.66% !important;
+    }
+}
+@media screen and (min-width:1024px){
+    .lg-100{
+        width: 100% !important;
+    }
+    .lg-66{
+        width: 67% !important;
+    }
+    .lg-50{
+        width: 48% !important;
+    }
+    .lg-40{
+        width: 39% !important;
+    }
+    .lg-33{
+        width: 30% !important;
+    }
+    .lg-25{
+        width: 25% !important;
+    }
+    .lg-20{
+        width: 20% !important;
+    }
+    .lg-15{
+        width: 15% !important;
+    }
+    .lg-16{
+        width: 16.66% !important;
+    }
+    .hero-section .trending{
+       padding: 8px 16px !important;        
+    }
+    .hero-section .hero-content h2{
+        margin-bottom: 32px !important;
+        font-size: 72px !important;
+    }
+    .hero-section .hero-content p{
+        margin-bottom: 32px !important;
+        padding: 16px !important;
+        font-size: 24px !important;
+    }
+    .hero-section .button-container button{
+        padding: 16px 32px !important;
+        font-size: 20px !important;
+        width: fit-content;
+    }
+    .hero-section .buttons{
+        justify-content: flex-start !important;
+        width: 100%;
+    }
+    .hero-section .button-container{
+        margin-right: 16px !important;
+    }
+    .hero-section .img-container{
+        height: 384px !important;
+        rotate: 2deg;
+    }
+    .hero-section .hero-img{
+        top: 108px !important;
+    }
+}
+@media screen and (min-width:1280px){
+    .xl-100{
+        width: 100% !important;
+    }
+    .xl-50{
+        width: 50% !important;
+    }
+    .xl-33{
+        width: 33% !important;
+    }
+    .xl-25{
+        width: 25% !important;
+    }
+    .xl-20{
+        width: 20% !important;
+    }
+    .xl-16{
+        width: 16.66% !important;
+    }
+}
+@media screen and (min-width:1500px){
+    .xxl-100{
+        width: 100% !important;
+    }
+    .xxl-50{
+        width: 50% !important;
+    }
+    .xxl-33{
+        width: 33% !important;
+    }
+    .xxl-25{
+        width: 25% !important;
+    }
+    .xxl-20{
+        width: 20% !important;
+    }
+    .xxl-16{
+        width: 16.66% !important;
+    }
+}
+@media screen and (min-width:1024){
+    
+}
